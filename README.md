@@ -223,7 +223,7 @@ Forecasts should be reviewed alongside business knowledge and updated as new act
 
 ## 👤 Author
 
-**[Your Name]**  
+**Mithun**  
 Data Analytics Intern · Thiranex Internship — Task 03
 
 ---
