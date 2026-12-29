@@ -1,0 +1,7 @@
+{
+  "MAE_INR": 47047.08,
+  "RMSE_INR": 59971.18,
+  "MAPE_percent": 3.31,
+  "Seasonal_Naive_MAE_INR": 60460.67,
+  "Holdout_months": 12
+}

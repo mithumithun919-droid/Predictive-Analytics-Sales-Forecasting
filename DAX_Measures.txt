@@ -1,0 +1,7 @@
+Total Historical Sales = SUM(retail_sales_cleaned[Sales_INR])
+Average Monthly Sales = AVERAGE(retail_sales_cleaned[Sales_INR])
+Total Orders = SUM(retail_sales_cleaned[Orders])
+Average Marketing Spend = AVERAGE(retail_sales_cleaned[Marketing_Spend_INR])
+Total Forecast = SUM(sales_forecast_2026[Forecast_Sales_INR])
+Forecast Lower Bound = SUM(sales_forecast_2026[Lower_80_INR])
+Forecast Upper Bound = SUM(sales_forecast_2026[Upper_80_INR])

@@ -1,0 +1,13 @@
+{
+  "name": "Thiranex Predictive Analytics Dark",
+  "dataColors": [
+    "#21C7A8",
+    "#4F8CFF",
+    "#F5B942",
+    "#F06B78",
+    "#9B8AFB"
+  ],
+  "background": "#0B1220",
+  "foreground": "#EDF4FF",
+  "tableAccent": "#21C7A8"
+}
